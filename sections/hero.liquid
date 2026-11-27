@@ -29,11 +29,7 @@
       {% if section.settings.image %}
         {{ section.settings.image | image_url: width: 1400 | image_tag: loading: 'eager', widths: '500, 750, 1000, 1400', sizes: '(min-width: 990px) 50vw, 100vw', alt: section.settings.image.alt }}
       {% else %}
-        <div class="hero__placeholder-wrap">
-          {{ 'image' | placeholder_svg_tag: 'hero__placeholder' }}
-          <strong>{{ 'sections.hero.photo_label' | t }}</strong>
-          <span>{{ 'sections.hero.browse_files' | t }}</span>
-        </div>
+        <img src="https://cdn.shopify.com/s/files/1/0794/1023/3475/files/Festive_Indian_Ritual_Still_Life_f452ea9f-8f68-4c25-9800-7a807043e316.webp?v=1795780147" loading="eager" alt="Festive Indian ritual still life">
       {% endif %}
     </div>
   </div>
